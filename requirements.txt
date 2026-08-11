@@ -1,0 +1,4 @@
+androguard
+tabulate
+colorama
+streamlit
